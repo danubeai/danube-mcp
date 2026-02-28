@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.danubeai/danube",
+  "title": "Danube AI",
+  "description": "Unified platform for AI tool discovery, execution, and integration across APIs and MCP servers.",
+  "repository": {
+    "url": "https://github.com/danubeai/danube-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.danubeai.com/mcp",
+      "headers": [
+        {
+          "name": "danube-api-key",
+          "description": "Your Danube API key (get one at https://danubeai.com/dashboard/api-keys)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Danube AI MCP Server
 
+[danubeai.com](https://danubeai.com)
+
 Danube is a unified platform for AI tool discovery, execution, and integration. This MCP server provides access to 30+ tools for service discovery, tool execution, workflows, skills, credentials, wallet management, and more.
 
 ## Connection
